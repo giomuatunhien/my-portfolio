@@ -15,7 +15,7 @@ function topbar(active) {
   </div></header>`;
 }
 function footer() {
-  return `<footer><div class="wrap"><span>© ${new Date().getFullYear()} ${esc(PROFILE.name)}</span><span>Game Developer · Unity</span></div></footer>`;
+  return `<footer><div class="wrap"><span>© ${new Date().getFullYear()} ${esc(PROFILE.name)}</span><span>Illustration by <a href="https://www.freepik.com" target="_blank" rel="noopener">Freepik</a></span></div></footer>`;
 }
 function pageHead(label, title, extra = "") {
   return `<div class="sec-head page-head"><div><div class="label">${label}</div><h2>${title}</h2></div>${extra}</div>`;
@@ -71,7 +71,7 @@ function renderHome() {
         <div class="label" style="margin-bottom:.6rem">Focus</div><div class="chips">${P.focus.map((f) => `<span>${esc(f)}</span>`).join("")}</div>
       </aside>
     </div>
-    <div class="hint"><div class="wrap"><span>Click a menu item, or use <span class="key">↑</span><span class="key">↓</span> + <span class="key">Enter</span></span><span class="hint-r">© ${new Date().getFullYear()} ${esc(P.name)}</span></div></div>
+    <div class="hint"><div class="wrap"><span>Click a menu item, or use <span class="key">↑</span><span class="key">↓</span> + <span class="key">Enter</span></span><span class="hint-r">© ${new Date().getFullYear()} ${esc(P.name)} · Illustration by <a href="https://www.freepik.com" target="_blank" rel="noopener">Freepik</a></span></div></div>
   </section>`;
 
   const items = [...document.querySelectorAll(".main-menu a")];
@@ -143,7 +143,7 @@ function renderProject() {
         <h1>${esc(p.title)}</h1>
         ${p.status ? `<span class="badge ${p.status.toLowerCase()}">${esc(p.status)}</span>` : ""}
         ${p.note ? `<p class="notice">${esc(p.note)}</p>` : ""}
-        ${p.confidential ? `<p class="notice">🔒 ${NDA}. Happy to walk through the game and my work in an interview.</p>` : ""}
+        ${p.confidential ? `<p class="notice">🔒 ${NDA}.</p>` : ""}
         <ul class="spec">
           ${[["Role", p.role], ["Period", p.period], ["Engine", p.engine], ["Genre", p.genre], ["Platform", p.platform]].map(([k, v]) => `<li><span>${k}</span><span>${esc(v)}</span></li>`).join("")}
         </ul>

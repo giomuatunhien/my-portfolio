@@ -17,7 +17,7 @@ const PROFILE = {
     "I enjoy the whole loop of making a game: prototyping the core mechanic and tuning how it feels.",
   ],
   focus: ["Unity", "C#", "Gameplay"],
-  photo: "", // optional, e.g. "multimedia/avatar.jpg"
+  photo: "multimedia/avatar.jpg", // Freepik illustration, credited in footer
   links: {
     email: "nq2019.dongmanhcuong020304@gmail.com",
     github: "https://github.com/giomuatunhien",
